@@ -40,7 +40,7 @@
       { title: 'Roseville Pine Cone brown vase 747-10, mint', price: 265, status: 'sold', date: 'Nov 2026', venue: 'eBay', url: eb('Roseville Pine Cone 747-10'), match: 'exact' },
       { title: 'Roseville brown Pine Cone handled vase 747', price: 210, status: 'sold', date: 'Oct 2026', venue: 'eBay', url: eb('Roseville Pine Cone 747'), match: 'exact' },
       { title: 'Roseville Pine Cone vase, brown, rim chip', price: 74, status: 'sold', date: 'Sep 2026', venue: 'regional auction', url: eb('Roseville Pine Cone chip'), match: 'close' },
-      { title: 'Roseville Pine Cone vase 747-10 brown', price: 345, status: 'asking', date: 'now', venue: 'Etsy', url: eb('Roseville Pine Cone brown'), match: 'exact' }
+      { title: 'Roseville Pine Cone vase 747-10 brown', price: 345, status: 'asking', date: 'now', venue: 'Etsy', url: 'https://www.etsy.com/search?q=' + encodeURIComponent('Roseville Pine Cone brown vase'), match: 'exact' }
     ]
   };
   const SECOND = { verdict: 'doubtful', headline: 'The shape and decoration fit, but nothing in these photos rules out a 1990s reproduction.',
@@ -51,7 +51,7 @@
       { tell: 'Weight', look_for: 'Fakes are often noticeably heavier for their size.', this_piece: 'cannot tell' }],
     alternative: 'A later reproduction made for the decorator market', value_if_alternative: { low: 15, high: 40 }, next_photo: 'The base mark under raking light' };
   const SELL = { title: 'Roseville Pottery Pine Cone Brown Vase 747-10 Handled Art Pottery 1930s 1940s', condition: 'Fill in after checking: rim, handles, base, crazing.',
-    description: 'Roseville Pottery Pine Cone vase in the brown colorway, shape 747, with molded pine cones and twig handles.\n\nCondition: please describe the rim, handles and any crazing honestly; buyers of Roseville look closely at photos of the base and rim.\n\nAdd the exact height and the full wording of the mark on the base.',
+    description: 'Roseville Pottery Pine Cone vase in the brown colorway, shape 747, with molded pine cones and twig handles.\n\nBuyers of Roseville look closely at photos of the base and rim, so show both.\n\nAdd the exact height and the full wording of the mark on the base.',
     specifics: [{ name: 'Brand', value: 'Roseville' }, { name: 'Pattern', value: 'Pine Cone' }, { name: 'Color', value: 'Brown' }, { name: 'Material', value: 'Pottery' }, { name: 'Age', value: '1930s to 1940s' }],
     start_price: 149, buy_now_price: 295, venue: 'eBay', venue_why: 'Roseville collectors search eBay by pattern and shape number, so a well-titled listing finds them.',
     photo_order: ['Front', 'Back', 'Base mark', 'Rim close-up', 'Next to a ruler'], shipping: 'Double box with 2 inches of padding on every side; insure it.' };

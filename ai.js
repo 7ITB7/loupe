@@ -66,7 +66,7 @@
         inM: Number((m.pricing || {}).prompt || 0) * 1e6,
         outM: Number((m.pricing || {}).completion || 0) * 1e6,
         ctx: m.context_length || 0
-      })).sort((a, b) => a.name.localeCompare(b.name))).catch(e => { modelsP = null; throw e; });
+      })).filter(m => m.inM >= 0 && m.outM >= 0).sort((a, b) => a.name.localeCompare(b.name))).catch(e => { modelsP = null; throw e; });
     }
     return modelsP;
   }
